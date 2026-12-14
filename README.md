@@ -1,3 +1,9 @@
+# Simple Java Socket Messenger
+
+A simple client-server text messenger built with Java sockets. The project consists of a server (server.java) and a client (client.java) that communicate over TCP using java.net and java.io. The default port used in the source code is 12345.
+
+## Setup notes
+
 When running both the client and server on the same device, ensure that they are connected to the same Wi-Fi network. For socket communication, employ "localhost" as the IP address in the client part.
 However, if using different devices, follow these steps:
 
